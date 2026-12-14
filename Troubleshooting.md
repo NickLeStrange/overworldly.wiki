@@ -57,6 +57,10 @@ The device doesn't know the portal's certificate yet. Install it as described in
 - Did the computer's address change? Click **Refresh…** next to **Addresses changed?** in **☰ → Remote Access…**.
 - Another firewall program (not the one built in to Ubuntu) may block the port: allow port **8443** (TCP) from your home network.
 
+## A new feature doesn't work, or shows nothing
+
+If the window shows a bar saying your servers run on an older version, the background service hasn't been updated yet: click **Update…** in that bar. Until then, the servers keep the features of the older version. **☰ → About → Troubleshooting → Debugging Information** shows the background service's version.
+
 ## The portal shows something old after an update
 
 An open portal page refreshes itself once the service has been updated. If it still looks old, press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>R</kbd> to reload the page fully.

@@ -38,7 +38,7 @@ Once remote access is set up, closing the app never stops the background service
 
 > **ℹ️ Updating and removing**
 >
-> When you update the app, **☰ → Remote Access…** says an update is ready for the background service. Updating it stops any running servers safely, and you start them again afterwards. **Remove…** puts everything back as it was: your servers move back to `MinecraftServers` in your home folder (checked first), and the mcserver user, the service and Caddy are removed.
+> When you update the app, a bar at the top of the window says your servers run on an older version, until you update the background service: click **Update…** there (or use **☰ → Remote Access…**). New features, like kits, play time and network traffic, only work once the service is updated. Updating it stops any running servers safely, and you start them again afterwards. **Remove…** puts everything back as it was: your servers move back to `MinecraftServers` in your home folder (checked first), and the mcserver user, the service and Caddy are removed.
 
 ## Portal users
 

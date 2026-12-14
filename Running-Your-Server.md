@@ -72,13 +72,15 @@ Want your servers to keep running without the app's window in the way? Open the 
 
 ## Server resources: how hard is your computer working?
 
-Next to the Console is the **Server resources** panel. The graphs scroll sideways like a heart monitor: the newest moment is on the right, and they show the last 5 minutes.
+Next to the Console is the **Server resources** panel (in the web portal: the **Status** page). The graphs scroll sideways like a heart monitor: the newest moment is on the right, and they show the last 5 minutes.
 
 | What you see | What it means |
 |---|---|
 | **CPU** (blue graph) | How busy the server keeps your computer's processor, as a share of the *whole* computer. A few percent is normal. Short spikes happen when players explore new land or lots of things happen at once. |
 | **Server memory** (green graph) | How much memory (RAM) this server is using. On Java servers, the dashed line is your **Maximum memory** setting. |
 | **Computer memory** | All of your computer's memory. Green is this server, grey is everything else (other apps and servers), and the empty part is free. |
+| **Server network** (orange: received) (purple: sent) | How much the server receives from players and sends to them each second, and in all since it started. Sending is usually more than receiving, because the server sends the world to players. 🟦 **Bedrock:** Not available: Bedrock players connect over UDP, which your computer doesn't count server by server. |
+| **Computer network** | Everything your computer receives and sends through its network connections (Wi-Fi, Ethernet): the servers, but also other programs, such as downloads, updates and video. |
 | **World size** | How much disk space the world in use takes up. It keeps growing as players explore, and switches from KiB to MiB to GiB (1 GiB is 1024 MiB). Hover over it to see the world's folder. |
 
 > **ℹ️ Java memory climbs, and that's OK**
@@ -120,7 +122,7 @@ Emoji can't be sent to the server, so the command box doesn't offer them.
 ## Players
 
 ![The Players tab](images/players.png)
-*The Players tab: see who's online, and make someone an operator (admin), kick them or ban them.*
+*The Players tab: see who's online, and make someone an operator (admin), kick them or ban them. Below: the addresses players connect to, with copy buttons (see [Letting friends join](Letting-Friends-Join)).*
 
 **Op** makes a player an **operator** (admin), so they can use commands in the game. Only give this to people you trust!
 

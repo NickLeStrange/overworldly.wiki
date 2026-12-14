@@ -48,4 +48,4 @@ Curious about a setting that isn't here? [Every setting explained](Every-Setting
 
 ---
 
-⬅️ Previous: [Messages, restarts & backups](Messages-Restarts-and-Backups) · Next: [Every setting explained](Every-Setting-Explained) ➡️
+⬅️ Previous: [Kits](Kits) · Next: [Every setting explained](Every-Setting-Explained) ➡️

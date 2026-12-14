@@ -12,6 +12,7 @@
 - [Running your server](Running-Your-Server)
 - [Letting friends join](Letting-Friends-Join)
 - [Messages, restarts & backups](Messages-Restarts-and-Backups)
+- [Kits](Kits)
 
 **⚙️ Settings**
 

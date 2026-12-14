@@ -81,4 +81,4 @@ To save space, **Automatic backups to keep** deletes the oldest automatic backup
 
 ---
 
-⬅️ Previous: [Letting friends join](Letting-Friends-Join) · Next: [Settings](Settings) ➡️
+⬅️ Previous: [Letting friends join](Letting-Friends-Join) · Next: [Kits](Kits) ➡️

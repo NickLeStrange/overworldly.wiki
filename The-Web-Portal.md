@@ -32,7 +32,7 @@ Open the address and type your **user name and password**, then the **6-digit co
 
 - **Servers** on the left show which are running and how many people are playing. Click one to open it.
 - **Console** shows the server's messages as they happen. Type a command at the bottom (if you may send commands). Players are listed on the right, with buttons for the commands you're allowed.
-- **Status** shows CPU and memory use and the world's size. **Settings**, **Packs**, **Backups** and **Schedule** work like the tabs in the app.
+- **Status** shows CPU and memory use and the world's size. **Settings**, **Packs**, **Backups**, **Schedule** and **Kits** work like the tabs in the app.
 - **Packs → Add packs** uploads pack files from the device you're using. You can choose several at once. Files that weren't added (because the upload was stopped, or you signed out) are deleted after a while.
 - **Settings** shows the server's settings, but a few can only be changed in the app on the server's computer: **RCON**, **query** and Java's **management server**. Each of them is another way to send commands to the server, which would get around the commands a person is allowed. Passwords in the settings, such as the RCON password, are never shown in the portal.
 - Under **Manage**: set up new servers, edit the message templates, manage users and see the activity log, if you're allowed.

@@ -57,4 +57,4 @@ For the add-on to talk to the app, the server setting `content-log-console-outpu
 
 ---
 
-⬅️ Previous: [Messages, restarts & backups](Messages-Restarts-and-Backups) · Next: [Settings](Settings) ➡️
+⬅️ Previous: [Play time](Play-Time) · Next: [Settings](Settings) ➡️

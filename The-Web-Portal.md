@@ -1,4 +1,4 @@
-The web portal lets you, and the people you choose, look after the servers from a web browser on a phone, tablet or another computer **in your home**. It does what the app does: start and stop servers, watch the console and send commands, change settings, add packs, make and restore backups, and set up messages and restarts. Each person only sees and does what you allow.
+The web portal lets you, and the people you choose, look after the servers from a web browser on a phone, tablet or another computer **in your home**. It does what the app does: start and stop servers, watch the console and send commands, change settings, add packs, make and restore backups, set up messages and restarts, play times and kits. Each person only sees and does what you allow.
 
 ## Turning it on
 

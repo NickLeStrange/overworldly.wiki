@@ -11,7 +11,7 @@ These belong to this app and change straight away:
 | Restart automatically after a crash | Turns the automatic restart on or off. |
 | 🟧 **Java:** Maximum / Starting memory | How much RAM the server may use. More memory helps with more players, but leave plenty for your computer. |
 | 🟧 Java executable | Leave it empty. The app finds Java by itself. |
-| Update server software | Downloads the newest official version. **Back up first!** (See [Backups &amp; updates](Backups-and-Updates).) |
+| Update server software | **Check for Updates…** sees if a newer official version is out and updates to it step by step, with a backup first. (See [Backups &amp; updates](Backups-and-Updates).) |
 | Back up world and settings | Saves a checked copy of your world and settings. See [Backups &amp; updates](Backups-and-Updates). |
 | Restore a backup | Puts one of the server's backups back. See [Restoring a backup](Restoring-a-Backup). |
 

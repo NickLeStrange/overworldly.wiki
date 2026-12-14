@@ -22,7 +22,7 @@ The app checks which Java your server needs and tells you. A newer Java usually 
 
 Players must use the **same version** as the server. In the Minecraft Launcher they can make an **Installation** for that version.
 
-🟦 **Bedrock:** The app always installs the **newest** Bedrock server (release or preview). Phones, consoles and Windows usually update the game automatically, and Bedrock players can only join a server of the **same version**. So when players see “Outdated server”, click **Update…** in Settings to catch up.
+🟦 **Bedrock:** The app always installs the **newest** Bedrock server (release or preview). Phones, consoles and Windows usually update the game automatically, and Bedrock players can only join a server of the **same version**. So when players see “Outdated server”, click **Check for Updates…** in Settings to catch up.
 
 Packs list the oldest game version they need. A pack made for a newer version than the server is ignored until the server is updated.
 

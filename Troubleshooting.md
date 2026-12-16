@@ -55,7 +55,7 @@ The device doesn't know the portal's certificate yet. Install it as described in
 - Is the device on the **same network** as the server's computer? A phone using mobile data can't reach it.
 - Try the address with numbers (like `https://192.168.1.20:8443`) instead of the name ending in `.local`. Some devices and some browsers, such as browsers installed as Flatpaks on Linux, can't look up `.local` names.
 - Did the computer's address change? Click **Refresh…** next to **Addresses changed?** in **☰ → Remote Access…**.
-- Another firewall program (not the one built in to Ubuntu) may block the port: allow port **8443** (TCP) from your home network.
+- The app opens the port in Ubuntu's firewall (ufw) and in the one Fedora, RHEL and openSUSE use (firewalld), when they're on. Another firewall program may still block it: allow port **8443** (TCP) from your home network.
 
 ## A new feature doesn't work, or shows nothing
 

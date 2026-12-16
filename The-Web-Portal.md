@@ -3,7 +3,7 @@ The web portal lets you, and the people you choose, look after the servers from 
 ## Turning it on
 
 1. Set up remote access first (see [Running your server](Running-Your-Server)), and add at least one **portal user**.
-2. In **☰ → Remote Access…**, click **Turn On…** next to **Web portal**. The portal uses port **8443** unless you choose another. Your computer asks for your password.
+2. In **☰ → Remote Access…**, click **Turn On…** next to **Web portal**. The portal uses port **8443** unless you choose another. Your computer asks for your password.<br>On Fedora, RHEL and openSUSE, SELinux only lets web servers use certain ports. Port 8443 always works there; for another port, the app needs the `semanage` tool (the `policycoreutils-python-utils` package), and tells you if it's missing.
 3. When it's done, the dialog shows the **addresses** to open, such as `https://mycomputer.local:8443`. The name ending in `.local` keeps working even if your computer's address on the network changes.
 
 Only devices on your home network can open the portal: anything from outside is turned away. **Turn Off…** stops it again and signs everyone out.

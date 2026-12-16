@@ -69,4 +69,4 @@ A few things are up to you:
 
 ---
 
-⬅️ Previous: [Restoring a backup](Restoring-a-Backup) · Next: [Troubleshooting](Troubleshooting) ➡️
+⬅️ Previous: [Restoring a backup](Restoring-a-Backup) · Next: [Caddy, the portal's web server](Caddy-the-Portals-Web-Server) ➡️

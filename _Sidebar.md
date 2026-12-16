@@ -36,6 +36,7 @@
 **🌐 Web portal**
 
 - [The web portal](The-Web-Portal)
+- [Caddy, the portal's web server](Caddy-the-Portals-Web-Server)
 
 **🛠️ Help**
 

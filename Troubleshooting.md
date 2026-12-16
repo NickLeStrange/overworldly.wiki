@@ -57,6 +57,10 @@ The device doesn't know the portal's certificate yet. Install it as described in
 - Did the computer's address change? Click **Refresh…** next to **Addresses changed?** in **☰ → Remote Access…**.
 - The app opens the port in Ubuntu's firewall (ufw) and in the one Fedora, RHEL and openSUSE use (firewalld), when they're on. Another firewall program may still block it: allow port **8443** (TCP) from your home network.
 
+## The portal: “Bad Gateway” (error 502)
+
+Caddy is running, but can't reach the background service. Check that the service is running (**☰ → About → Troubleshooting → Debugging Information**), then **Turn Off…** and **Turn On…** the portal in **☰ → Remote Access…**, which sets Caddy's access up again. `journalctl -u caddy -n 50` shows Caddy's own messages; see [Caddy, the portal's web server](Caddy-the-Portals-Web-Server).
+
 ## A new feature doesn't work, or shows nothing
 
 If the window shows a bar saying your servers run on an older version, the background service hasn't been updated yet: click **Update…** in that bar. Until then, the servers keep the features of the older version. **☰ → About → Troubleshooting → Debugging Information** shows the background service's version.
@@ -83,4 +87,4 @@ After 3 crashes in 10 minutes the app stops restarting it. Scroll up in the Cons
 
 ---
 
-⬅️ Previous: [The web portal](The-Web-Portal) · Next: [Words explained](Words-Explained) ➡️
+⬅️ Previous: [Caddy, the portal's web server](Caddy-the-Portals-Web-Server) · Next: [Words explained](Words-Explained) ➡️

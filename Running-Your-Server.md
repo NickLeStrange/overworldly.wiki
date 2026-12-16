@@ -30,7 +30,7 @@ Remote access will let you look after your servers from a web browser on another
 - A **system user called mcserver** is created. Your servers run as this user from then on, not as you, so the web portal could never reach your own files. It can't log in and has no password.
 - The background service is installed in `/opt/mc-server-manager` and **starts with the computer**, so the portal can reach your servers even when you're not logged in. It can only change its own folder.
 - Your servers **move** to `/var/lib/mc-server-manager/servers`. Every file is checked after copying, and the originals are deleted only once the servers work in their new place. You still have full access to them, and **☰ → Open Server Folder** still works.
-- **Caddy**, the web server that will show the portal over a secure connection, is installed and stays switched off until you turn the portal on. On Ubuntu, Debian, Fedora and RHEL (and Rocky Linux, AlmaLinux and CentOS Stream) it comes from Caddy's own website; on openSUSE (Tumbleweed and Leap) it's openSUSE's own copy of Caddy. Systems based on these work too. On other systems, install Caddy yourself first, as [Caddy's website](https://caddyserver.com/docs/install) explains; the app tells you if it's needed.
+- **Caddy**, the web server that will show the portal over a secure connection, is installed and stays switched off until you turn the portal on. On Ubuntu, Debian, Fedora and RHEL (and Rocky Linux, AlmaLinux and CentOS Stream) it comes from Caddy's own website; on openSUSE (Tumbleweed and Leap) it's openSUSE's own copy of Caddy. Systems based on these work too. On other systems, install Caddy yourself, as [Caddy's website](https://caddyserver.com/docs/install) explains; the app tells you if it's needed. [Caddy, the portal's web server](Caddy-the-Portals-Web-Server) explains it all.
 
 Stop your servers first, then click **Set Up Remote Access…**. Your computer asks for **your password**. It asks every time anything about remote access changes, so nobody who sits down at your unlocked computer can change it. Setting up takes a few minutes, and the dialog shows each step. Afterwards, click **Restart the App**.
 
@@ -38,7 +38,7 @@ Once remote access is set up, closing the app never stops the background service
 
 > **ℹ️ Updating and removing**
 >
-> When you update the app, a bar at the top of the window says your servers run on an older version, until you update the background service: click **Update…** there (or use **☰ → Remote Access…**). New features, like kits, play time and network traffic, only work once the service is updated. Updating it stops any running servers safely, and you start them again afterwards. **Remove…** puts everything back as it was: your servers move back to `MinecraftServers` in your home folder (checked first), and the mcserver user, the service and Caddy are removed.
+> When you update the app, a bar at the top of the window says your servers run on an older version, until you update the background service: click **Update…** there (or use **☰ → Remote Access…**). New features, like kits, play time and network traffic, only work once the service is updated. Updating it stops any running servers safely, and you start them again afterwards. **Remove…** puts everything back as it was: your servers move back to `MinecraftServers` in your home folder (checked first), and the mcserver user, the service and Caddy (if the app installed it) are removed.
 
 ## Portal users
 
